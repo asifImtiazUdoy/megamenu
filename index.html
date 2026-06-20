@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spine Medicine & Surgery of Long Island - Megamenu Preview</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Interactive preview of the premium megamenu design for Spine Medicine & Surgery of Long Island. Explore treatments, conditions, specialists, and patient resources.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement Bar / Top Space (Optional but adds premium look) -->
+  <div class="announcement-bar">
+    <span>Providing advanced, compassionate care for spine health on Long Island</span>
+  </div>
+
+  <!-- Header Wrapper -->
+  <header class="main-header" id="main-header">
+    <div class="header-container">
+      
+      <!-- Brand Logo Area -->
+      <a href="#" class="brand-logo" id="brand-logo-link">
+        <div class="logo-icon-wrapper">
+          <!-- Stylized spine leaf logo in SVG -->
+          <svg class="logo-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+            <!-- Curved Spine-like Leaf Shape 1 -->
+            <path d="M50 10 C35 30 35 55 50 75 C65 55 65 30 50 10 Z" fill="none" stroke="var(--color-gold)" stroke-width="3" stroke-linecap="round"/>
+            <!-- Inner leaf / vertebrate segments -->
+            <path d="M50 25 C43 32 43 42 50 50 C57 42 57 32 50 25 Z" fill="var(--color-gold)" opacity="0.6"/>
+            <path d="M50 48 C45 53 45 60 50 66 C55 60 55 53 50 48 Z" fill="var(--color-gold)" opacity="0.8"/>
+            <path d="M50 64 C47 67 47 72 50 76 C53 72 53 67 50 64 Z" fill="var(--color-gold)"/>
+            <!-- Abstract Spine curves on left and right -->
+            <path d="M36 40 C28 50 28 65 38 75 C42 65 42 50 36 40 Z" fill="none" stroke="var(--color-gold)" stroke-width="2"/>
+            <path d="M64 40 C72 50 72 65 62 75 C58 65 58 50 64 40 Z" fill="none" stroke="var(--color-gold)" stroke-width="2"/>
+            <path d="M42 85 C36 92 44 105 50 110 C56 105 64 92 58 85 C50 90 50 90 42 85 Z" fill="none" stroke="var(--color-gold)" stroke-width="2"/>
+            <!-- Spine Central Cord line -->
+            <line x1="50" y1="10" x2="50" y2="115" stroke="var(--color-gold)" stroke-width="1.5" stroke-dasharray="3 3"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-line-1">SPINE MEDICINE</span>
+          <span class="brand-line-2">& SURGERY OF</span>
+          <span class="brand-line-3">LONG ISLAND</span>
+        </div>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav class="nav-bar" id="main-nav-bar">
+        <ul class="nav-list">
+          <li class="nav-item" data-menu="conditions">
+            <button class="nav-link" aria-expanded="false" id="btn-conditions">
+              Conditions <span class="arrow-icon">▼</span>
+            </button>
+          </li>
+          <li class="nav-item" data-menu="treatments">
+            <button class="nav-link" aria-expanded="false" id="btn-treatments">
+              Treatments <span class="arrow-icon">▼</span>
+            </button>
+          </li>
+          <li class="nav-item" data-menu="doctors">
+            <button class="nav-link" aria-expanded="false" id="btn-doctors">
+              Doctors <span class="arrow-icon">▼</span>
+            </button>
+          </li>
+          <li class="nav-item" data-menu="patients">
+            <button class="nav-link" aria-expanded="false" id="btn-patients">
+              For Patients <span class="arrow-icon">▼</span>
+            </button>
+          </li>
+          <li class="nav-item" data-menu="about">
+            <button class="nav-link" aria-expanded="false" id="btn-about">
+              About Us <span class="arrow-icon">▼</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Action Button (Contact Us) -->
+      <div class="header-action">
+        <a href="#contact" class="btn-contact" id="btn-contact-us">
+          Contact Us <span class="btn-arrow">➔</span>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- MEGAMENU CONTAINER -->
+    <div class="megamenu-wrapper" id="megamenu-wrapper">
+
+      <!-- Panel 1: Conditions -->
+      <div class="megamenu-panel" data-panel="conditions" id="panel-conditions">
+        <div class="panel-container">
+          <div class="panel-grid conditions-grid">
+            
+            <!-- Column 1: Conditions Submenu (with two lists internally) -->
+            <div class="menu-column span-three-cols">
+              <h3 class="column-title">Conditions</h3>
+              <div class="column-divider"></div>
+              <div class="sub-columns">
+                <ul class="link-list">
+                  <li><a href="#">Back Pain</a></li>
+                  <li><a href="#">Neck Pain Treatment</a></li>
+                  <li><a href="#">Disc Herniation</a></li>
+                  <li><a href="#">Sciatica</a></li>
+                  <li><a href="#">Spinal Stenosis</a></li>
+                </ul>
+                <ul class="link-list">
+                  <li><a href="#">Scoliosis</a></li>
+                  <li><a href="#">Degenerative Disc Disease</a></li>
+                  <li><a href="#">Spinal Fracture</a></li>
+                  <li><a href="#">Complex Spine Disorders</a></li>
+                  <li><a href="#">Kyphosis</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Column 2: Not Sure Where To Start? -->
+            <div class="menu-column">
+              <h3 class="column-title font-serif">Not Sure Where To Start?</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list starting-list">
+                <li><a href="#">Do you really need spine surgery?</a></li>
+                <li><a href="#">Schedule a Consultation</a></li>
+                <li><a href="#">Meet Our Doctors</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Gray Placeholder Block -->
+            <div class="menu-column flex-center">
+              <div class="gray-placeholder-box" id="placeholder-conditions">
+                <!-- Empty or minimal design to match screenshot -->
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Treatments -->
+      <div class="megamenu-panel" data-panel="treatments" id="panel-treatments">
+        <div class="panel-container">
+          <div class="panel-grid treatments-grid">
+            
+            <!-- Column 1: Surgical Treatments -->
+            <div class="menu-column">
+              <h3 class="column-title">Surgical Treatments</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list">
+                <li><a href="#">Minimally invasive spine surgery</a></li>
+                <li><a href="#">Spinal fusion surgery</a></li>
+                <li><a href="#">ACDF</a></li>
+                <li><a href="#">Laser spine surgery</a></li>
+                <li><a href="#">Endoscopic spine surgery</a></li>
+                <li><a href="#">Computer-assisted spine surgery</a></li>
+                <li><a href="#">Total disc replacement</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 2: Pain Management -->
+            <div class="menu-column">
+              <h3 class="column-title">Pain Management</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list">
+                <li><a href="#">Trigger point injections</a></li>
+                <li><a href="#">Epidural steroid injections</a></li>
+                <li><a href="#">Facet blocks</a></li>
+                <li><a href="#">Radiofrequency ablation</a></li>
+                <li><a href="#">Joint injections</a></li>
+                <li><a href="#">Intracept for low back pain</a></li>
+                <li><a href="#">Interventional pain management</a></li>
+                <li><a href="#">Cancer pain management</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Spine Technology -->
+            <div class="menu-column">
+              <h3 class="column-title">Spine Technology</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list">
+                <li><a href="#">Robotic surgery</a></li>
+                <li><a href="#">Intra-operative navigation</a></li>
+                <li><a href="#">Cervical disc replacement</a></li>
+                <li><a href="#">Ultrasound spinal surgery</a></li>
+                <li><a href="#">dualPortel endoscopic surgery</a></li>
+                <li><a href="#">Oblique lumbar interbody fusion</a></li>
+                <li><a href="#">MI-TLIF</a></li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Doctors -->
+      <div class="megamenu-panel" data-panel="doctors" id="panel-doctors">
+        <div class="panel-container">
+          <div class="doctors-panel-header">
+            <h2 class="doctors-title">Our Spine Surgeons and Pain Management Specialists</h2>
+          </div>
+          <div class="doctors-grid">
+            
+            <!-- Doctor Card 1 -->
+            <div class="doctor-card" id="card-dr-choi">
+              <div class="doctor-image-wrapper">
+                <img src="assets/dr_choi.png" alt="Dr. Choi" class="doctor-image">
+              </div>
+              <div class="doctor-info">
+                <h4 class="doctor-name">Meet Dr. Choi</h4>
+                <p class="doctor-specialty">Founder & Orthopaedic Spine Surgeon</p>
+              </div>
+            </div>
+
+            <!-- Doctor Card 2 -->
+            <div class="doctor-card" id="card-dr-toombs">
+              <div class="doctor-image-wrapper">
+                <img src="assets/dr_toombs.png" alt="Dr. Toombs" class="doctor-image">
+              </div>
+              <div class="doctor-info">
+                <h4 class="doctor-name">Meet Dr. Toombs</h4>
+                <p class="doctor-specialty">Orthopaedic Spine Surgeon</p>
+              </div>
+            </div>
+
+            <!-- Doctor Card 3 -->
+            <div class="doctor-card" id="card-dr-ledesma">
+              <div class="doctor-image-wrapper">
+                <img src="assets/dr_ledesma.png" alt="Dr. Ledesma" class="doctor-image">
+              </div>
+              <div class="doctor-info">
+                <h4 class="doctor-name">Meet Dr. Ledesma</h4>
+                <p class="doctor-specialty">Orthopaedic Spine Surgeon</p>
+              </div>
+            </div>
+
+            <!-- Doctor Card 4 -->
+            <div class="doctor-card" id="card-dr-argyriou">
+              <div class="doctor-image-wrapper">
+                <img src="assets/dr_argyriou.png" alt="Dr. Argyriou" class="doctor-image">
+              </div>
+              <div class="doctor-info">
+                <h4 class="doctor-name">Meet Dr. Argyriou</h4>
+                <p class="doctor-specialty">Pain Management Specialist</p>
+              </div>
+            </div>
+
+            <!-- Doctor Card 5 -->
+            <div class="doctor-card" id="card-dr-calabrese">
+              <div class="doctor-image-wrapper">
+                <img src="assets/dr_calabrese.png" alt="Dr. Calabrese" class="doctor-image">
+              </div>
+              <div class="doctor-info">
+                <h4 class="doctor-name">Meet Dr. Calabrese</h4>
+                <p class="doctor-specialty">Pain Management Specialist</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 4: Patients -->
+      <div class="megamenu-panel" data-panel="patients" id="panel-patients">
+        <div class="panel-container">
+          <div class="panel-grid patients-grid">
+            
+            <!-- Column 1: Before Your Visit -->
+            <div class="menu-column">
+              <h3 class="column-title">Before Your Visit</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list">
+                <li><a href="#">Do you really need spine surgery?</a></li>
+                <li><a href="#">First visit</a></li>
+                <li><a href="#">Patient forms</a></li>
+                <li><a href="#">Billing and insurance</a></li>
+                <li><a href="#">Patient Portal</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 2: Your Procedure -->
+            <div class="menu-column">
+              <h3 class="column-title">Your Procedure</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list">
+                <li><a href="#">Pre-op & post-op instructions</a></li>
+                <li><a href="#">Billing & Insurance</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Reviews & Media -->
+            <div class="menu-column">
+              <h3 class="column-title">Reviews & Media</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list">
+                <li><a href="#">Testimonials</a></li>
+                <li><a href="#">Case Studies</a></li>
+                <li><a href="#">Video</a></li>
+                <li><a href="#">Featured Press</a></li>
+                <li><a href="#">The Spine Med Journal</a></li>
+                <li><a href="#">Leave A Review</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 4: Testimonial Gray Box -->
+            <div class="menu-column flex-center">
+              <div class="gray-placeholder-box testimonial-box" id="placeholder-patients">
+                <span class="testimonial-text">Testimonial here</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 5: About Us -->
+      <div class="megamenu-panel" data-panel="about" id="panel-about">
+        <div class="panel-container">
+          <div class="panel-grid about-grid">
+            
+            <!-- Column 1: Our Locations -->
+            <div class="menu-column">
+              <h3 class="column-title">Our Locations</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list">
+                <li><a href="#">Ronkonkoma office</a></li>
+                <li><a href="#">Garden City office</a></li>
+                <li><a href="#">New Jersey office</a></li>
+                <li><a href="#">Huntington office</a></li>
+                <li><a href="#">Queens office</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 2: More -->
+            <div class="menu-column">
+              <h3 class="column-title">More</h3>
+              <div class="column-divider"></div>
+              <ul class="link-list">
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Spine Med Journal</a></li>
+                <li><a href="#">Patient Portal</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Gray Placeholder Block -->
+            <div class="menu-column flex-center span-two-cols">
+              <div class="gray-placeholder-box map-placeholder" id="placeholder-about">
+                <!-- Empty or minimal map style placeholder -->
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Dummy Hero & Content Section to simulate a real page layout -->
+  <main class="page-content">
+    <section class="hero-section">
+      <div class="hero-container">
+        <h1>Advanced Spine Care Tailored to You</h1>
+        <p>At Spine Medicine & Surgery of Long Island, we specialize in providing state-of-the-art surgical and non-surgical treatments for back pain, neck pain, and complex spinal disorders.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn-primary">Our Services</a>
+          <a href="#" class="btn-secondary">Request Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Review Dashboard (Locks dropdown panels open for layout review) -->
+    <section class="review-dashboard" id="review-dashboard">
+      <div class="dashboard-container">
+        <h2>Megamenu Visual Verification Switcher</h2>
+        <p>The megamenu automatically appears on hover during normal browsing. Use the buttons below to <strong>lock</strong> open individual states exactly as displayed in your layout reference image.</p>
+        <div class="switcher-buttons">
+          <button class="btn-switch active" data-lock="none" id="lock-none">
+            Interactive Hover
+          </button>
+          <button class="btn-switch" data-lock="conditions" id="lock-conditions">
+            State 1: Conditions
+          </button>
+          <button class="btn-switch" data-lock="treatments" id="lock-treatments">
+            State 2: Treatments
+          </button>
+          <button class="btn-switch" data-lock="doctors" id="lock-doctors">
+            State 3: Doctors
+          </button>
+          <button class="btn-switch" data-lock="patients" id="lock-patients">
+            State 4: For Patients
+          </button>
+          <button class="btn-switch" data-lock="about" id="lock-about">
+            State 5: About Us
+          </button>
+        </div>
+        <div class="dashboard-status">
+          Status: <span id="current-status-text">Hover Mode Active</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; 2026 Spine Medicine & Surgery of Long Island. All rights reserved.</p>
+  </footer>
+
+  <!-- Script for toggling active states -->
+  <script src="script.js"></script>
+</body>
+</html>
